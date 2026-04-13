@@ -1,0 +1,183 @@
+ body {
+   font-size: 20px;
+    background-color: white;
+ }
+
+ /* header {
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   background-color: whitesmoke;
+   border-radius: 20px;
+   margin-bottom: 30px;
+   width: 100%;*/
+
+ header {
+   background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../img/header2.jpg");
+   /*background-color: rgb(226, 226, 226);*/
+   background-position: left;
+   background-size: cover;
+   border-radius: 20px;
+   margin-bottom: 30px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   text-align: center;
+ }
+
+ .lpr{
+   color: white;
+ }
+
+ .list a{
+   color: white;
+ }
+
+ .lappeenranta {
+   display: flex;
+   flex-direction: column;
+   text-align: center;
+   align-items: center;
+ }
+
+ .navul li::before{
+   position: absolute;
+ }
+
+ .navul { /*display: contents;*/
+  flex-wrap: wrap;
+   text-align: center;
+   font-size: 22px;
+   font-weight: bold;
+   gap: 20px;
+   text-align: right;
+   list-style: none;
+   color: white;
+   top: 10px;
+   right: 10px;
+   text-wrap: wrap;
+   display: flex;
+   justify-content: center;
+ }
+
+ p {
+    color: black;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ h1 {
+    color: rgb(0, 97, 29);
+    text-align: center;
+ }
+
+ h2 {
+    color: rgb(0, 97, 29);
+    text-align: center;
+ }
+
+th, td {
+     border: 1px solid black;
+     border-collapse: collapse;
+     border-spacing: 0px;
+ }
+
+ table {
+   border-collapse: collapse;
+   border-spacing: 0px;
+ }
+
+ .btn {
+    cursor: pointer;
+    background-color: rgb(0, 97, 29);
+    color: white;
+ }
+
+ .btn:hover {
+     background-color: pink;
+ }
+
+ a {
+    text-decoration: none;
+    color: rgb(0, 97, 29);
+ }
+
+ a:hover {
+    text-decoration: underline;
+ }
+
+/*Tässä on koko sivun sisältö*/
+ .main {
+   max-width: 100%;
+   height: auto;
+    border-radius: 30px;
+    background-color: whitesmoke;
+    color: black;
+    padding: 5%;
+    border: 0px solid black;
+    border-radius: 30px;
+    margin-bottom: 10px;
+    margin-left: 15%;
+    margin-right: 15%;
+ }
+
+/*Tässä ovat kaikki selectit*/
+select {
+    width: 300px;
+    height: 30px;
+}
+
+img {
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+   display:flex;
+   justify-content: center;
+   max-width: 100%;
+   height: auto;
+   object-fit: contain;
+   align-items: center;
+   border-radius: 20px;
+}
+
+.footer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /*display: flex;
+  gap: 10px;
+  justify-content: center;*/
+}
+
+footer{
+  width: 100%;
+  border: 1px;
+  border-radius: 5px;
+  font-size: 5px;
+  border-radius: 10px;
+  border: 1px;
+  background-color: green;
+}
+
+.audio{
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: green;
+}
+
+.list2 a{
+  color: white;
+}
+
+.table-wrap{
+  overflow-x: auto;
+}
+
+.table1{
+margin: 0 auto;
+border-collapse: collapse;
+}
